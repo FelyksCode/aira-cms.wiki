@@ -4,4 +4,4 @@
 
 By utilising [Filament version 4](https://filamentphp.com/docs/4.x/getting-started) to create a admin panel, I've created a couple filament resources to manage a couple Laravel models.
 
-[User Resources](#)
+[User Resources](https://github.com/FelyksCode/aira-cms/wiki/User-Resources)
