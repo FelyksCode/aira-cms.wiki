@@ -4,4 +4,14 @@
 
 By utilising [Filament version 4](https://filamentphp.com/docs/4.x/getting-started) to create a admin panel, I've created a couple filament resources to manage a couple Laravel models.
 
-[User Resources](https://github.com/FelyksCode/aira-cms/wiki/User-Resources)
+
+## ⚡ Filament Resources
+
+- [👤 Users](https://github.com/FelyksCode/aira-cms/wiki/User-Resources)
+- [🖼️ Banners](https://github.com/FelyksCode/aira-cms/wiki/Banner-Resources)
+- [📰 News](https://github.com/FelyksCode/aira-cms/wiki/News-Resources)
+- [🤖 AI Features](https://github.com/FelyksCode/aira-cms/wiki/AI-Feature-Resources)
+- [🧬 Cancers](https://github.com/FelyksCode/aira-cms/wiki/Cancer-Resources)
+- [⚙️ AI Feature Options](https://github.com/FelyksCode/aira-cms/wiki/AI-Feature-Option-Resources)
+- [📊 Histories](https://github.com/FelyksCode/aira-cms/wiki/History-Resources)
+- [🏢 Organizations](https://github.com/FelyksCode/aira-cms/wiki/Organization-Resources)
