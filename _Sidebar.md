@@ -1,12 +1,13 @@
-# Navigations
-1. [Home](https://github.com/FelyksCode/aira-cms/wiki)
-2. [Filament Resources](https://github.com/FelyksCode/aira-cms/wiki/Filament-Resources#filament-resources)
-    * [Users Resources](https://github.com/FelyksCode/aira-cms/wiki/User-Resources)
-    * [Banner Resources](https://github.com/FelyksCode/aira-cms/wiki/Banner-Resources)
-    * [News Resources](https://github.com/FelyksCode/aira-cms/wiki/News-Resources)
-    * [AI Feature Resources](https://github.com/FelyksCode/aira-cms/wiki/AI-Feature-Resources)
-    * [Cancer Resources](https://github.com/FelyksCode/aira-cms/wiki/Cancer-Resources)
-    * [AI Feature Option Resources](https://github.com/FelyksCode/aira-cms/wiki/AI-Feature-Option-Resources)
-    * [History Resources](https://github.com/FelyksCode/aira-cms/wiki/History-Resources)
-    * [Organization Resources](https://github.com/FelyksCode/aira-cms/wiki/Organization-Resources)
-    
+# 📚 Navigation
+
+- [🏠 Home](https://github.com/FelyksCode/aira-cms/wiki)
+
+## ⚡ Filament Resources
+- [👤 Users](https://github.com/FelyksCode/aira-cms/wiki/User-Resources)
+- [🖼️ Banners](https://github.com/FelyksCode/aira-cms/wiki/Banner-Resources)
+- [📰 News](https://github.com/FelyksCode/aira-cms/wiki/News-Resources)
+- [🤖 AI Features](https://github.com/FelyksCode/aira-cms/wiki/AI-Feature-Resources)
+- [🧬 Cancers](https://github.com/FelyksCode/aira-cms/wiki/Cancer-Resources)
+- [⚙️ AI Feature Options](https://github.com/FelyksCode/aira-cms/wiki/AI-Feature-Option-Resources)
+- [📊 Histories](https://github.com/FelyksCode/aira-cms/wiki/History-Resources)
+- [🏢 Organizations](https://github.com/FelyksCode/aira-cms/wiki/Organization-Resources)
